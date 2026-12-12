@@ -158,3 +158,34 @@ footer {
         padding: 1em 0;
     }
 }
+
+/* Format Scott Sampson's speaker page */
+.speaker {
+
+    /* Presentation title */
+    h1 {
+        color: var(--accent-color);
+    }
+
+    /* Month and speaker name */
+    h2 {
+        color: black;
+    }
+
+    /* Spacing between biography paragraphs */
+    p {
+        padding: .5em 0;
+    }
+}
+
+/* Adjust the layout for smaller screens */
+@media (max-width: 650px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    aside {
+        padding-right: 0;
+    }
+}
