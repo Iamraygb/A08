@@ -87,28 +87,39 @@ header {
 }
 
 /* Format the main content */
+/* Place the sidebar and main section side by side */
 main {
-    clear: left;
+    display: flex;
     padding: 0 1em 1em;
+}
 
-    /* Add a rounded border around the guest speakers heading */
-    h1 {
-        border: 2px solid var(--accent-color);
-        border-radius: 10px;
-        padding-inline: .5em;
-    }
+/* Guest speaker sidebar */
+aside {
+    flex-basis: 25%;
+    min-width: 0;
+    padding-right: .75em;
+    overflow-wrap: anywhere;
+}
 
-    /* Indent and italicize the member's quote */
-    blockquote {
-        font-style: italic;
-        padding: 0 1em;
-    }
+/* Main section of the website */
+section {
+    flex-basis: 75%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
 
-    /* Add rounded double borders to speaker pictures */
-    img {
-        border: 4px double var(--accent-color);
-        border-radius: 10px;
-    }
+/* Format the member's quotation */
+blockquote {
+    font-style: italic;
+    padding: 0 1em;
+}
+
+/* Separate the featured speaker from other content */
+.featured {
+    display: flow-root;
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding: .5em 0;
 }
 
 /* Format the copyright footer */
